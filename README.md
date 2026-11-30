@@ -59,8 +59,8 @@ I build things for the web and grind DSA in Java. Most of my time goes into lear
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashishraj1504/ashishraj1504/output/github-snake-dark.svg?v=2" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/ashishraj1504/ashishraj1504/output/github-snake.svg?v=2" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashishraj1504/ashishraj1504/output/snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/ashishraj1504/ashishraj1504/output/snake.svg" />
 </picture>
 
 </div>
