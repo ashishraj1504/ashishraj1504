@@ -83,12 +83,6 @@ const ashish = {
 
 </div>
 
-<!-- ========================= GOALS ========================= -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&section=header&text=%F0%9F%8E%AF%202026%20Goals&fontSize=20&fontColor=ffffff" width="100%" />
-
-- [ ] Solve 300+ DSA problems in Java
-- [ ] Ship & deploy a full-stack Next.js + Node.js project
-- [ ] Prepare a strong GSoC proposal
 
 <!-- ========================= FOOTER ========================= -->
 <div align="center">
