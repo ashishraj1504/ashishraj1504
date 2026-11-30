@@ -1,97 +1,81 @@
-<!-- ========================= HEADER ========================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=240&section=header&text=Ashish%20Raj&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Java%20DSA%20%E2%80%A2%20Open%20Source&descSize=18&descAlignY=60" width="100%" />
+<img src="assets/header.svg" alt="Ashish Raj — full stack dev, Java & DSA, open source" width="100%" />
 
-<a href="https://github.com/ashishraj1504">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00F5D4&center=true&vCenter=true&random=false&width=700&height=45&lines=%F0%9F%9A%80+Building+interactive+web+experiences;%E2%98%95+Solving+DSA+problems+in+Java;%F0%9F%8C%B1+Contributing+to+Open+Source;%F0%9F%8E%AF+Preparing+for+GSoC;%F0%9F%93%9A+Reading+manga+between+commits" alt="typing" />
-</a>
+<br/>
+
+<a href="https://linkedin.com/in/ashishraj3108"><img src="https://img.shields.io/badge/LinkedIn-0d0d0d?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="https://discord.gg/ashishraj99"><img src="https://img.shields.io/badge/Discord-0d0d0d?style=flat-square&logo=discord&logoColor=white" /></a>
+<a href="mailto:ashishraj6426@gmail.com"><img src="https://img.shields.io/badge/Email-0d0d0d?style=flat-square&logo=gmail&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=ashishraj1504&style=flat-square&color=e63946&label=views" />
+
+</div>
+
+<img src="assets/divider.svg" width="100%" />
+
+## about
+
+I build things for the web and grind DSA in Java. Most of my time goes into learning full stack development and making my first open source contributions. I'm working towards GSoC. When the laptop is closed, I'm reading manga.
+
+| | |
+|---|---|
+| **building** | Full stack projects, Java DSA practice |
+| **learning** | JavaScript, React, Next.js, Node.js |
+| **need help with** | Advanced backend, system design, GSoC prep |
+| **open to** | Web projects, open source, odd software ideas |
+| **ask me about** | Java, JavaScript, DSA, Git & GitHub |
+
+<img src="assets/divider.svg" width="100%" />
+
+## stack
+
+<img src="https://img.shields.io/badge/Java-1a1a1a?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-1a1a1a?style=flat-square&logo=javascript&logoColor=white" />
+<img src="https://img.shields.io/badge/C-1a1a1a?style=flat-square&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-1a1a1a?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1a1a1a?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/React-1a1a1a?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-1a1a1a?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-1a1a1a?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-1a1a1a?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-1a1a1a?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-1a1a1a?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-1a1a1a?style=flat-square&logo=visualstudiocode&logoColor=white" />
+
+<img src="assets/divider.svg" width="100%" />
+
+## work
+
+<a href="https://github.com/ashishraj1504/HotelManagementSystem"><img src="https://github-readme-stats.shion.dev/api/pin/?username=ashishraj1504&repo=HotelManagementSystem&bg_color=0d0d0d&title_color=e63946&text_color=c9c9cf&icon_color=e63946&border_color=2a2a2d" /></a>
+
+<!-- Add more as you build them. Copy the line above and change the repo name:
+<a href="https://github.com/ashishraj1504/YOUR-REPO"><img src="https://github-readme-stats.shion.dev/api/pin/?username=ashishraj1504&repo=YOUR-REPO&bg_color=0d0d0d&title_color=e63946&text_color=c9c9cf&icon_color=e63946&border_color=2a2a2d" /></a>
+-->
+
+<img src="assets/divider.svg" width="100%" />
+
+## numbers
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.shion.dev/api?username=ashishraj1504&show_icons=true&hide_border=false&count_private=true&bg_color=0d0d0d&title_color=e63946&text_color=c9c9cf&icon_color=e63946&border_color=2a2a2d&ring_color=e63946" />
+<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ashishraj1504&layout=compact&bg_color=0d0d0d&title_color=e63946&text_color=c9c9cf&border_color=2a2a2d" />
+
+<img width="95%" src="https://streak-stats.demolab.com/?user=ashishraj1504&background=0d0d0d&ring=e63946&fire=e63946&currStreakNum=f2f2f2&sideNums=f2f2f2&currStreakLabel=e63946&sideLabels=c9c9cf&dates=8b8b92&stroke=2a2a2d&border=2a2a2d" />
 
 <br/><br/>
 
-<a href="https://linkedin.com/in/ashishraj3108"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://discord.gg/ashishraj99"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-<a href="mailto:ashishraj6426@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=ashishraj1504&style=for-the-badge&color=00f5d4&label=PROFILE+VIEWS" />
+<img width="100%" src="https://raw.githubusercontent.com/ashishraj1504/ashishraj1504/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
 
-</div>
+<br/><br/>
 
-<!-- ========================= ABOUT ========================= -->
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&section=header&text=%E2%9C%A8%20About%20Me&fontSize=20&fontColor=ffffff" width="100%" />
-
-```js
-const ashish = {
-  username: "ashishraj1504",
-  role: "Full Stack Developer in the making",
-  currentlyWorkingOn: ["Java DSA", "Full Stack Web Dev", "Open Source"],
-  currentlyLearning: ["JavaScript", "React", "Next.js", "Node.js"],
-  lookingForHelpWith: ["Advanced Backend", "System Design", "GSoC Prep"],
-  openToCollaborateOn: ["Web Projects", "Open Source", "Innovative Ideas"],
-  askMeAbout: ["Java", "JavaScript", "DSA", "Git", "GitHub"],
-  funFact: "I love interactive UI effects, open source & manga 📖",
-};
-```
-
-<!-- ========================= TECH ========================= -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&section=header&text=%F0%9F%9B%A0%EF%B8%8F%20Tech%20Stack&fontSize=20&fontColor=ffffff" width="100%" />
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,js,c,html,css,react,nextjs,nodejs,tailwind,git,github,vscode&perline=12" />
-
-</div>
-
-<!-- ========================= PROJECTS ========================= -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&section=header&text=%F0%9F%9A%80%20Featured%20Projects&fontSize=20&fontColor=ffffff" width="100%" />
-
-<!-- Replace repo names & descriptions. Pinned-repo cards update automatically. -->
-<div align="center">
-
-<a href="https://github.com/ashishraj1504/HotelManagementSystem"><img src="https://github-readme-stats.shion.dev/api/pin/?username=ashishraj1504&repo=HotelManagementSystem&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/ashishraj1504/REPO-2"><img src="https://github-readme-stats.shion.dev/api/pin/?username=ashishraj1504&repo=REPO-2&theme=tokyonight&hide_border=true" /></a>
-
-<a href="https://github.com/ashishraj1504/REPO-3"><img src="https://github-readme-stats.shion.dev/api/pin/?username=ashishraj1504&repo=REPO-3&theme=tokyonight&hide_border=true" /></a>
-<a href="https://github.com/ashishraj1504/REPO-4"><img src="https://github-readme-stats.shion.dev/api/pin/?username=ashishraj1504&repo=REPO-4&theme=tokyonight&hide_border=true" /></a>
-
-</div>
-
-<!-- ========================= STATS ========================= -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=40&section=header&text=%F0%9F%93%8A%20GitHub%20Stats&fontSize=20&fontColor=ffffff" width="100%" />
-
-<div align="center">
-
-<img height="190" src="https://github-readme-stats.shion.dev/api?username=ashishraj1504&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
-<img height="190" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ashishraj1504&theme=tokyonight&hide_border=true&layout=donut-vertical" />
-
-<img width="95%" src="https://streak-stats.demolab.com/?user=ashishraj1504&theme=tokyonight&hide_border=true&border_radius=10" />
-
-### 🧊 3D Contribution Graph
-<img width="100%" src="https://raw.githubusercontent.com/ashishraj1504/ashishraj1504/main/profile-3d-contrib/profile-night-rainbow.svg" />
-
-</div>
-
-<!-- ========================= SNAKE ========================= -->
-<div align="center">
-
-### 🐍 Contribution Snake
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashishraj1504/ashishraj1504/output/github-snake-dark.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/ashishraj1504/ashishraj1504/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/ashishraj1504/ashishraj1504/output/github-snake.svg" />
 </picture>
 
 </div>
 
+<img src="assets/divider.svg" width="100%" />
 
-<!-- ========================= FOOTER ========================= -->
-<div align="center">
-
-### ✍️ Dev Quote of the Moment
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
-
-</div>
+<div align="center"><sub>ashishraj1504 &nbsp;·&nbsp; ashishraj6426@gmail.com</sub></div>
